@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Zamówienie Pizzy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-box">
+    <h2>Formularz Zamówienia</h2>
+    
+    <form id="pizzaForm">
+        <div class="field">
+            <label for="size">Rozmiar pizzy:</label>
+            <select id="size">
+                <option value="15">Mała – 15 zł</option>
+                <option value="25">Średnia – 25 zł</option>
+                <option value="35">Duża – 35 zł</option>
+            </select>
+        </div>
+
+        <div class="field">
+            <label>Dodatki:</label>
+            <input type="checkbox" class="topping" value="5"> Ser (+5 zł)<br>
+            <input type="checkbox" class="topping" value="4"> Pieczarki (+4 zł)<br>
+            <input type="checkbox" class="topping" value="6"> Szynka (+6 zł)<br>
+            <input type="checkbox" class="topping" value="3"> Oliwki (+3 zł)
+        </div>
+
+        <div class="field">
+            <label for="quantity">Ilość pizz:</label>
+            <input type="number" id="quantity" value="1">
+        </div>
+
+        <div class="field">
+            <label for="address">Adres dostawy:</label>
+            <input type="text" id="address">
+        </div>
+
+        <button type="button" id="orderBtn">Zamów</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
